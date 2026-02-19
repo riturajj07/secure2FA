@@ -15,8 +15,8 @@ DB_PASS = "2005"
 DB_NAME = "secure_2fa"
 
 # Gmail credentials (App Password required)
-EMAIL_ADDRESS = 'riturajj2005@gmail.com'  # <- your Gmail
-EMAIL_PASSWORD = 'aeuh rtxh zldj xosh'    # <- App password, not Gmail login
+EMAIL_ADDRESS = 'your email'  # <- your Gmail
+EMAIL_PASSWORD = 'your password'    # <- App password, not Gmail login
 SMTP_SERVER = 'smtp.gmail.com'
 SMTP_PORT = 587
 
@@ -210,3 +210,4 @@ tk.Button(root, text="Register", command=register_screen, **button_style).pack(p
 tk.Button(root, text="Login", command=login_screen, **button_style).pack(pady=5)
 
 root.mainloop()
+
